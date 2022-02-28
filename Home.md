@@ -6,6 +6,8 @@ First, you have to download the project or cloning it with `git clone git@github
 
 To use Vulk in your project, it's very simple, all you have to do is include the file you want (ex: `#include <Vulk/Window.hpp>`) and after that you will have access to all the features that Vulk can offer
 
+Here is an example of a main using Vulk
+
 ```cpp
 #include <Vulk/Contexts/ContextVulkan.hpp>
 #include <Vulk/Window.hpp>
